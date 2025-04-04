@@ -1,0 +1,64 @@
+Welcome to the Django-Portfolio-Article-webApp wiki!
+
+# **Building Django web’s Command**
+
+1. Create and run a virtual environment inside a new file in C:/
+
+`python -m venv myenv
+myenv\Scripts\activate`
+
+2. install the django 
+
+`pip3 install django`
+
+3. Navigate to the desired folder and create a Django project inside that folder.
+
+`cd path\to\your\directory`
+
+`django-admin startproject myproject .`
+
+`cd myproject`
+
+4. to open it in the VS write 
+
+`code .`
+
+5. To create an application within the project 'which you can do inside the vs terminal later'
+
+`python manage.py startapp myapp`
+
+6. Run the server to test the project.
+
+`python manage.py runserver`
+
+7. Create and verify the SQLite database.
+
+`python manage.py migrate`
+
+`python manage.py showmigrations`
+
+8. inside VS you'll have to create apps, base.html inside templates folder in the root, and install django_bootstrap5>> so put it in the installed app in the settings.
+
+----
+**`pip** install django-bootstrap5` before make base.html
+
+base.html must contain in head
+
+```html
+ {% load django_bootstrap5 %}{% bootstrap_css %}{% bootstrap_javascript %}
+```
+
+and in the body
+
+```html
+    {% block content %}{% endblock %}
+
+```
+
+and the base.html should be added to setting in template's DIRS attribute 
+
+`'DIRS': [BASE_DIR **/** 'templates'],`  
+
+summary of today works:
+
+portf & article html pages is done and combined ‘inherited’ with the base.html
