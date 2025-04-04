@@ -39,8 +39,7 @@ myenv\Scripts\activate`
 
 8. inside VS you'll have to create apps, base.html inside templates folder in the root, and install django_bootstrap5>> so put it in the installed app in the settings.
 
-----
-**`pip** install django-bootstrap5` before make base.html
+`pip install django-bootstrap5` before make base.html
 
 base.html must contain in head
 
